@@ -4,7 +4,7 @@ Evennia settings file.
 The available options are found in the default settings file found
 here:
 
-/home/admin/eclipse-mud/evennia/evennia/settings_default.py
+https://www.evennia.com/docs/latest/Setup/Settings-Default.html
 
 Remember:
 
@@ -32,9 +32,8 @@ from evennia.settings_default import *
 ######################################################################
 
 # This is the name of your game. Make it catchy!
-SERVERNAME = "Under the Eclipse"
-WEBSERVER_PORTS = [(30000, 30005)]
-WEBSOCKET_CLIENT_PORT = 30001
+SERVERNAME = "mygame"
+
 
 ######################################################################
 # Settings given in secret_settings.py override those in this file.
